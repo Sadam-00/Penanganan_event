@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onresize</title>
+</head>
+<body>
+    <p>Mencoba untuk mengubah ukuran jendela pada browser sesuai yang diinginkan.</p>
+
+<p id="demo"></p>
+
+<script>
+function myFunction() {
+  let w = window.outerWidth; //mengambil lebar total jendela(termasuk border & toolbar)
+  let h = window.outerHeight; //mengambil tinggi jendela
+  let txt = "Window size: width=" + w + ", height=" + h; // teks berisi informasi ukuran
+  document.getElementById("demo").innerHTML = txt;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ondblclick</title>
+</head>
+<body>
+    <!-- Berfungsi untuk menjalankan function ketika di click 2 kali -->
+    <p ondblclick="myFunction()">Saat menclick 2 kali pada paragraf dia akan memicu suatu fungsi.</p>
+
+    <p id="demo"></p>
+
+    <script>
+    function myFunction() {
+      document.getElementById("demo").innerHTML += "Halo dunia";
+}
+    </script>
+</body>
+</html>

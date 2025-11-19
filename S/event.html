@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event</title>
+</head>
+<body onunload = "console.log('Terimakasih! jangan lupa kembali')">
+    <h1>Selamat datang</h1> -->
+    <body>
+     <select id="selest1" onchange="handleChange()">
+        <option value="">Pilih menu kamu</option>
+        <option value="americano">americano</option>
+        <option value="vanilla latte">vanilla latte</option>
+        <option value="susu">susu</option>
+    </select>
+    
+
+   <input 
+    type="text" 
+    id="input1" 
+    placeholder="focus & blur event"
+    onfocus="console.log('onfocus: input sedang aktif')"
+    onblur="console.log('onblur: input kehilangan fokus')"> </input>
+
+
+    
+</body>
+</html>
